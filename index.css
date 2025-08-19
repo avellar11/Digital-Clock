@@ -1,0 +1,24 @@
+body {
+    background-image: url(assets/digital-clock.png.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+.clock-container {
+    backdrop-filter: blur(3px);
+}
+
+.clock {
+    font-size: 4rem;
+    color: white;
+    font-family: monospace;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.74);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
